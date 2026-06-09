@@ -7,7 +7,7 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/05/29 13:26:15 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/05 23:54:25 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/09 13:29:33 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -59,3 +59,7 @@ def main() -> None:
 
     except (KeyboardInterrupt, EOFError):
         print("\nOperation cancelled")
+
+
+if __name__ == "__main__":
+    main()

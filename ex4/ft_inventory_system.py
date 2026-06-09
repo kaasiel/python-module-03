@@ -7,7 +7,7 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/06/05 15:55:45 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/05 23:56:29 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/09 14:11:00 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -68,12 +68,17 @@ def main() -> None:
             if inventory[item] < inventory[least_abundant]:
                 least_abundant = item
 
-    print(f"Item most abundant: {most_abundant} with quantity "
-          f"{inventory[most_abundant]}")
-    print(f"Item least abundant: {least_abundant}"
-          f" with quantity {inventory[least_abundant]}")
-    inventory.update({'magic_item': 1})
-    print(f"updated inventory: {inventory}")
+        print(f"Item most abundant: {most_abundant} with quantity "
+              f"{inventory[most_abundant]}")
+        print(f"Item least abundant: {least_abundant}"
+              f" with quantity {inventory[least_abundant]}")
+        inventory.update({'magic_item': 1})
+        print(f"updated inventory: {inventory}")
+    else:
+        print("Item most abundant: 0 quantity")
+        print("Item least abundant: 0 quantity")
+        inventory.update({'magic_item': 1})
+        print(f"updated inventory: {inventory}")
 
 
 if __name__ == "__main__":
