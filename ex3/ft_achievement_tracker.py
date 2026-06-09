@@ -7,7 +7,7 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/06/02 11:15:19 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/09 14:07:46 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/09 14:14:07 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -37,47 +37,47 @@ def main() -> None:
     common_ach = set.intersection(*players_data)
     all_distinct = set.union(*players_data)
     print("=== Achievement Tracker System ===")
-    print(f"\nPlayer Alice: {players_data[1]}")
-    print(f"Player Bob: {players_data[2]}")
+    print(f"\nPlayer Alice: {players_data[0]}")
+    print(f"Player Bob: {players_data[1]}")
     print(f"Player Charlie: {players_data[2]}")
     print(f"Player Dylan: {players_data[3]}")
     print(f"\nAll distinct achievements: {all_distinct}")
     print(f"\nCommon achievements: {common_ach}")
 
-    alice_unique = set(players_data[1]).difference(
-        players_data[2],
-        players_data[3],
-        players_data[4])
-
-    print(f"\nOnly Alice has: {alice_unique}")
-
-    bob_unique = set(players_data[2]).difference(
-        players_data[1],
-        players_data[3],
-        players_data[4])
-
-    print(f"\nOnly Bob has: {bob_unique}")
-
-    dylan_unique = set(players_data[3]).difference(
-        players_data[1],
-        players_data[2],
-        players_data[4])
-
-    print(f"\nOnly Dylan has: {dylan_unique}")
-
-    charlie_unique = set(players_data[4]).difference(
+    alice_unique = set(players_data[0]).difference(
         players_data[1],
         players_data[2],
         players_data[3])
 
+    print(f"\nOnly Alice has: {alice_unique}")
+
+    bob_unique = set(players_data[1]).difference(
+        players_data[0],
+        players_data[2],
+        players_data[3])
+
+    print(f"\nOnly Bob has: {bob_unique}")
+
+    dylan_unique = set(players_data[2]).difference(
+        players_data[0],
+        players_data[1],
+        players_data[2])
+
+    print(f"\nOnly Dylan has: {dylan_unique}")
+
+    charlie_unique = set(players_data[3]).difference(
+        players_data[0],
+        players_data[1],
+        players_data[2])
+
     print(f"\nOnly Charlie has: {charlie_unique}")
 
     print("\nAlice is missing:"
-          f"{set(achievements).difference(players_data[1])}")
+          f"{set(achievements).difference(players_data[0])}")
     print("\nBob is missing:"
-          f"{set(achievements).difference(players_data[2])}")
+          f"{set(achievements).difference(players_data[1])}")
     print("\nCharlie is missing:"
-          f"{set(achievements).difference(players_data[3])}")
+          f"{set(achievements).difference(players_data[2])}")
     print("\nDylan is missing:"
           f"{set(achievements).difference(players_data[3])}")
 

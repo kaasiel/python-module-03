@@ -7,7 +7,7 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/05/29 13:26:15 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/09 13:29:33 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/09 14:22:16 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -21,8 +21,8 @@ def get_player_pos() -> tuple[float, float, float]:
         coord = user_input.split(",")
         res: list = [0.0, 0.0, 0.0]
         i = 0
-        if len(coord) != 3:
-            print("Invalid syntax")
+        if coord[3:]:
+            raise ValueError("Invalid syntax")
             continue
         try:
             while (i < 3):
