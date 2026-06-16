@@ -7,14 +7,14 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/06/02 11:15:19 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/09 14:14:07 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/12 14:59:58 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
 import random
 
 
-def gen_player_achievements(achievement: list) -> set:
+def gen_player_achievements(achievement: list[str]) -> set[str]:
     num = random.randint(5, len(achievement))
     chosen_ach = random.sample(achievement, num)
     return set(chosen_ach)
