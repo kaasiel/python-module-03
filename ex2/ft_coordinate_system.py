@@ -7,7 +7,7 @@
 #   By: belaindr <belaindr@student.42antananarivo.   +#+  +:+       +#+       #
 #                                                  +#+#+#+#+#+   +#+          #
 #   Created: 2026/05/29 13:26:15 by belaindr            #+#    #+#            #
-#   Updated: 2026/06/16 23:55:23 by belaindr           ###   ########.fr      #
+#   Updated: 2026/06/27 10:35:22 by belaindr           ###   ########.fr      #
 #                                                                             #
 # ########################################################################### #
 
@@ -29,8 +29,9 @@ def get_player_pos() -> tuple[float, float, float]:
                 i += 1
         except ValueError as e:
             print(f"Error on parameter '{coord[i]}': {e}")
-        except IndexError as e:
-            print(f"Wrong numer of arg: {e}")
+        except IndexError:
+            print("Wrong numer of arg, please Enter new coordinates as floats"
+                  " in format 'x,y,z':")
             continue
         x = res[0]
         y = res[1]
